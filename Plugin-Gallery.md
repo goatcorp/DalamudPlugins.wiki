@@ -2,6 +2,8 @@
 
 Here are some of the XIV Launcher plugins, along with a quick view of the plugin's settings or functionality. If you don't see a plugin listed here, don't be afraid to contribute some information about it! This page requires manual updates.
 
+If you don't have access to update the wiki directly, you can also ask on the xivlauncher discord to find a person who can submit changes on your behalf.
+
 | Name	| Description	| Author	|
 |-------|---------------|-----------|
 | [Accurate CountDown](#accurate-countdown) | Shows the current countdown time. | Haplo064 |
