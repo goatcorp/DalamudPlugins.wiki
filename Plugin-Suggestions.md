@@ -1,1 +1,1 @@
-## This has been deprecated. Please review and submit ideas [here](https://github.com/goatcorp/suggestions)!
+## This wiki page has been deprecated. Please review and submit ideas [here](https://github.com/goatcorp/suggestions)!
