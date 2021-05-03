@@ -32,7 +32,7 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [Item Search Plugin](#item-search-plugin) | Search for items. Type /xlitem to open search window. | Caraxi |
 | [JobIcons](3jobicons) | Names are dumb, use icons instead. | haplo, daemitus |
 | [Kapture](#kapture) | Track your loot. | kalilistic |
-| [MacroRecursion](#macrorecursion) | Execute macros from macros. /runmacro ## \[shared\] \[line\] | Caraxi |
+| [Macro Chain](#macrochain) | Allows macros to continue into the next macro | Caraxi |
 | [MapLinker](#maplinker) | Automatically record the maplinks in chat and retrieval later. | Bluefissure |
 | [Market board](#market-board)  | Browse the market board. /pmb to open. | fmauNeko |
 | [Mouseover Action](!mouseover-action) | This plugin allows for macro-like use of actions without any macro delay. /pmoaction to open UI | attick |
@@ -144,22 +144,15 @@ You can view the map pin with `/tmap`
 
 ### Kapture
 
-### MacroRecursion
-Execute macros from macros. /runmacro <slot number> [shared] [line]
+### Macrochain
+Allows macros to continue into the next macro.
 
-There are no plugin settings. Do note that running a macro will cancel the current one. MacroRecursion is a fancy GOTO statement, not a way to run a macro and then return to where you were.
+Use `/nextmacro` to chain from one macro slot to the next one (ex, macro slot 1 will then start executing macro slot 2)
 
-To use MacroRecursion, add a `/runmacro` line to one of your macros.
-* Slot Number - Which macro slot should be executed
-* S/Shared - whether this is an individual macro or one from the shared macros screen (optional)
-* Line - what line number the macro should execute from. (optional)
+Use `/nextmacro down` to chain from one macro slot to the one below it (ex, macro slot 1 will then start executing macro slot 11)
 
-Example macro (Shared macro slot 83)
-```
-/bread <wait.11>
-/bread motion <wait.11>
-/runmacro 83 shared 2
-```
+Use `/runmacro ## [individual|shared]` to run macro slot `##` (individual or shared optional. Defaults to individual macros)
+**NOTE**: Cannot be used from inside a macro. This is to prevent loops or infinite macros.
 
 ### MapLinker
 
