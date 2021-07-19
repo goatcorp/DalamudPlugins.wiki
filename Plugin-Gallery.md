@@ -114,7 +114,6 @@ Adds a Skyrim inspired compass to your HUD.
 
 ![compass](https://user-images.githubusercontent.com/79720646/126107476-7a7a4f21-59fa-40e7-8148-3be90b7d7f31.png)
 
-
 ### Damage Info Plugin
 
 ### DeepDungeonDex
