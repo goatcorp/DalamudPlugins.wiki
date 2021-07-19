@@ -11,6 +11,7 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [Aether Sense (18+)](#aether-sense-18) | Elevate your gaming experience to gaming euphoria with integrated adult intimate hardware. Requires a Buttplug.io library server, such as Intiface Desktop: https://intiface.com/desktop/ | Ms.Tress |
 | [Better Party Finder](#better-party-finder) | Filter the party finder better.<br><br>All vanilla filtering is available, plus:<br><br>\- Create filter presets to easily switch between<br>\- Whitelist/blacklist specific duties and categories<br>\- Add character names to hide PFs from<br>\- Remove PFs above maximum item level<br>\- Filter on item level range<br>\- Filter on multiple jobs and slots (ex. MCH + GNB available) | ascclemens |
 | [Browser Host](#browser-host) | Dalamud plugin for in-game browser rendering. Think OverlayPlugin, but it's in the game itself.<br>Use the settings button below or the '/bh config' command to configure. | ackwell |
+| [Burnt Toast](#burnt-toast) | Dalamud plugin that hides toast notifications: Alerts that show up in the middle of the screen. | ascclemens |
 | [Character Data Sync](#character-data-sync) | This plugin allows you to use your character data from your main character on all others. | goat |
 | [Chat Bubbles](#chat-bubbles) | Enables in-game chat bubbles. | Haplo064 |
 | [Chat Extender](#chat-extender) | **DEPRECATED** This plugin adds functionality to FFXIV in-game chat. | Haplo064 |
@@ -78,6 +79,9 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 ### Better Party Finder
 
 ### Browser Host
+
+### Burnt Toast
+This plugin hides toast notifications: Alerts that show up in the middle of the screen.
 
 ### Character Sync Config
 This plugin allows you to use your character data from your main character on all others.
