@@ -9,6 +9,7 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [Accurate CountDown](#accurate-countdown) | Shows the current countdown time. | Haplo064 |
 | [Adventurer in Need](#adventurer-in-need) | Recieve a notification when a duty roulette is in need of a role. /pbonus to setup | Caraxi |
 | [Aether Sense (18+)](#aether-sense-18) | Elevate your gaming experience to gaming euphoria with integrated adult intimate hardware. Requires a Buttplug.io library server, such as Intiface Desktop: https://intiface.com/desktop/ | Ms.Tress |
+| [AutoVisor](#autovisor) |  Automatically change visor, headslot hiding, and weapon hiding status for different player states, as weel as default CPoses per job.<br>/autovisor - Use to open the graphical user interface.<br>/ppose - Use with [Stand, Weapon, Sit, GroundSit, Doze] [#] to set specific pose. | Ottermandias |
 | [Better Party Finder](#better-party-finder) | Filter the party finder better.<br><br>All vanilla filtering is available, plus:<br><br>\- Create filter presets to easily switch between<br>\- Whitelist/blacklist specific duties and categories<br>\- Add character names to hide PFs from<br>\- Remove PFs above maximum item level<br>\- Filter on item level range<br>\- Filter on multiple jobs and slots (ex. MCH + GNB available) | ascclemens |
 | [Browser Host](#browser-host) | Dalamud plugin for in-game browser rendering. Think OverlayPlugin, but it's in the game itself.<br>Use the settings button below or the '/bh config' command to configure. | ackwell |
 | [Burnt Toast](#burnt-toast) | Dalamud plugin that hides toast notifications: Alerts that show up in the middle of the screen. | ascclemens |
@@ -16,12 +17,15 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [Chat Bubbles](#chat-bubbles) | Enables in-game chat bubbles. | Haplo064 |
 | [Chat Extender](#chat-extender) | **DEPRECATED** This plugin adds functionality to FFXIV in-game chat. | Haplo064 |
 | [ChatCoordinates](#chatcoordinates) | Places flag marker on map from coordinates in chat. "/coord help" or "/ctp help" for more info. | kij |
+| [Compass](#compass) | Plugin adds a Skyrim inspired compass to the game | Chivalik|
 | [Damage Info Plugin](!damage-info-plugin) | Configurable UI options for extra damage information. /dmginfo displays the config. | perchbird |
 | [DeepDungeonDex](#deepdungeondex) | A live bestiary for Deep Dungeon. (Only Heaven-on-High supported for now, Palace of the Dead support planned for later)<br>Shows target mob aggro type, a subjective threat level, vulnerability to stun, and a general overview of notable mechanics.<br>Threat level is meant to be taken with a grain of salt, is aimed towards solo players, and assumes a general familiarity with<br>deep dungeon mechanics and the class being played.<br>Information is accurate to the best of my knowledge based on crowdsourced information, but please ping me in either the<br>Deep Dungeons or QuickLauncher Discord servers if anything is found to be inaccurate or if you'd like to make a report on untested data. | Strati |
 | [Discord Chat Bridge](#discord-chat-bridge) | This plugin allows you to receive your chat messages inside of discord and chat on FFXIV remotely. | goat |
 | [Discord Rich Presence](#discord-rich-presence) | This plugin allows you display your character and current zone in your Discord profile. | goat |
+| [EasyEyes](#easyEyes) | Hides VFXs which are too bright or distracting | ocealot |
 | [Expanded Search Info](#expanded-search-info) | Displays extra information pulled from search info when examining.<br><br>Support for:<br>\- Any plain text URL<br>\- Pastebin.com<br>\- carrd.co/crd.co<br>\- F-List<br>\- Refsheet<br><br>Simply examine someone with a search info containing pointers to one of<br>these locations and the plugin will display information automatically. | ascclemens |
 | [Fantasy Player](#fantasy-player) | Control Spotify playback from within FFX | BiscuitUmU |
+| [Fancy Loading Screens](#fancy-loading-screens) | This plugin shows the destination zone's concept art while loading. | goat |
 | [FPS Plugin](#fps-plugin) | Display game FPS. | Caraxi |
 | [GatherBuddy](#gatherbuddy) | Adds commands to simplify gathering by finding nodes and their locations via item name and a UI to keep track of special node uptimes. | Ottermandias |
 | [Globetrotter](!globetrotter) | Automatically shows where treasure maps are located. | ascclemens |
@@ -38,13 +42,14 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [Market board](#market-board)  | Browse the market board. /pmb to open. | fmauNeko |
 | [Mouseover Action](!mouseover-action) | This plugin allows for macro-like use of actions without any macro delay. /pmoaction to open UI | attick |
 | [NeatNoter](#neatnoter) | A note-taking plugin. | karashiiro |
+| [No Kill Plugin](#no-kill-plugin) | A plugin that prevents the game from killing itself with lobby error. | Bluefissure |
 | [NoSoliciting](#nosoliciting) | Customisable chat and Party Finder filtering. In addition to letting<br>you filter anything from chat and PF, it comes with built-in filters<br>for the following:<br><br>\- RMT (both gil and content)<br>\- FC ads<br>\- RP ads<br>\- Phishing messages<br>\- Static recruitment<br>\- Trade ads<br>\- Community ads<br>\- Any PF with an item level over the max | ascclemens |
 | [Oops, All Lalafells!](#oops-all-lalafells) | Turn everyone into Lalafells! (Note: If disabling this plugin, you need to switch zones to restore everyone to their original race.) | Ava (Forairan) |
 | [Orchestrion Plugin](#orchestrion-plugin) | Adds a simple front-end for browsing and changing the in-game BGM. /porch to open | meli |
 | [OwO](#OwO) | This plugin uwu's your chat. | goat |
 | [PaissaHouse](#paissahouse) | Makes note of open houses when viewing a housing ward from an aetheryte. | mommothazaz123 |
 | [Peeping Tom](#peeping-tom) | Shows who is currently or was previously targeting you. | ascclemens |
-| [penny pincher](#penny-pincher) | Copies 1 below the cheapest offer to your clipboard when you check marketboard prices. /penny help | tesu |
+| [Penny Pincher](#penny-pincher) | Copies 1 below the cheapest offer to your clipboard when you check marketboard prices. /penny help | tesu |
 | [PingPlugin](#pingplugin) | A ping display plugin for Dalamud. | karashiiro |
 | [Pixel Perfect](#pixel-perfect) | Adds an indicator of your hitbox. | Haplo064 |
 | [PlayerTrack](#playertrack) | Keep track of players you meet. | kalilistic |
@@ -59,7 +64,7 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 | [SoundSetter](#soundsetter) | A Dalamud plugin that allows volume control from anywhere, including gpose and cutscenes. | karashiiro |
 | [Teleporter](#teleporter) | Chat Commands for teleporting to Aetherytes. /tp for help | Pohky |
 | [TextToTalk](#texttotalk) | Chat TTS. Use /tttconfig to configure the enabled channels and triggers/exceptions. | karashiiro |
-| [Title Edit](#title-edit) | Create, share, and shuffle custom title screens for FFXIV. | attick & perchbird |
+| [TitleEdit](#titleedit) | Create, share, and shuffle custom title screens for FFXIV. | attick & perchbird |
 | [Tourist](#tourist) | Tourist adds a window to assist with the sightseeing log.<br><br>\- Show when sightseeing log vistas are available<br>\- Add markers for ARR vistas<br>\- Open vista locations on your map<br>\- Hide already completed or unavailable vistas<br>\- Show the command needed for each vista | ascclemens |
 | [VFXEditor](#vfxeditor) | VFX editor, open with /vfxedit | ocealot |
 | [Visibility](#visibility) | Allows you to hide players, pets chocobos and minions.<br>Includes VoidList, which is a better blacklist.<br>Accessible via /pvis<br>More information available via /xlhelp | Dragon |
@@ -75,6 +80,11 @@ If you don't have access to update the wiki directly, you can also ask on the xi
 ### Adventurer in Need
 
 ### Aether Sense (18+)
+### AutoVisor
+
+Automatically change visor, headslot hiding, and weapon hiding status for different player states, as weel as default CPoses per job.<br><br> /autovisor - Use to open the graphical user interface.<br><br> /ppose Use with [Stand, Weapon, Sit, GroundSit, Doze] [#] to set specific pose.
+
+![Autovisor Config - General and class specific](https://user-images.githubusercontent.com/79720646/126108807-bc530eed-0a4f-4e6a-bc7f-f62c5c471555.png)
 
 ### Better Party Finder
 
@@ -99,6 +109,12 @@ This plugin is dead as of 5.3. Work is being done to split it into separate plug
 
 ### ChatCoordinates
 
+### Compass
+Adds a Skyrim inspired compass to your HUD.
+
+![compass](https://user-images.githubusercontent.com/79720646/126107476-7a7a4f21-59fa-40e7-8148-3be90b7d7f31.png)
+
+
 ### Damage Info Plugin
 
 ### DeepDungeonDex
@@ -113,9 +129,16 @@ You can open the settings with `/prp` in game
 ![Rich Presence screenshot](images/Plugin-Gallery/GimhR.png)
 ![Discord Rich Presence settings screen](images/Plugin-Gallery/Gil8x.png)
 
+### Easy Eyes
+
 ### Expanded Search Info
 
 ### Fantasy Player
+
+### Fancy Loading Screens
+This plugin shows the destination zone's concept art while loading.
+
+![Loading screen for Gridania](https://user-images.githubusercontent.com/79720646/126109785-f31e51c5-bd45-4a68-bc26-8f2dad0bd3d0.png)
 
 ### FPS Plugin
 
@@ -186,6 +209,9 @@ You can open and close the plugin with `/notebook`
 
 Click on "New Note" to make a new note. You can click on existing entries to open them again. Automatic backups/exports can be configured in the settings section.
 ![Neatnoter interface](images/Plugin-Gallery/Gilbv.png)
+
+### No Kill Plugin
+A plugin that prevents the game from killing itself with lobby error.
 
 ### NoSoliciting
 Hides RMT in chat and the party finder.
@@ -278,7 +304,7 @@ You can open the settings with `/tp config`
 
 ### TextToTalk
 
-### Title Edit
+### TitleEdit
 
 ### Tourist
 
